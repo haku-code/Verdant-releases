@@ -4,21 +4,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>Verdant</title>
     <item>
-      <title>Verdant 1.3.1</title>
-      <pubDate>Sun, 25 Oct 2026 04:18:50 +0000</pubDate>
-      <sparkle:version>87</sparkle:version>
-      <sparkle:shortVersionString>1.3.1</sparkle:shortVersionString>
+      <title>Verdant 1.4.0</title>
+      <pubDate>Sat, 05 Dec 2026 02:47:20 +0000</pubDate>
+      <sparkle:version>89</sparkle:version>
+      <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
-<h2>Verdant 1.3.1</h2>
+<h2>Verdant 1.4.0</h2>
 <ul>
-<li>アカウントと決まったフォルダの順番を変えられるようにする</li>
+<li>請求書を CSV にする機能、一覧からボードへのドラッグ、ボードでのカード作成を足す</li>
 </ul>
       ]]></description>
-      <enclosure url="https://github.com/haku-code/Verdant-releases/releases/download/v1.3.1/Verdant-1.3.1-universal.dmg" type="application/octet-stream" length="12999305" sparkle:edSignature="ZAxHx1GU2WZ+wZMQxu55ehrDIE2boIOB2x0GQjQFPUIzAYUCEpoZlMLbSZalIXCZsn0IDDDZlreh7Q3NdF3ADA=="></enclosure>
+      <enclosure url="https://github.com/haku-code/Verdant-releases/releases/download/v1.4.0/Verdant-1.4.0-universal.dmg" type="application/octet-stream" length="13216778" sparkle:edSignature="FLtz2sMRi8zzw0M4p7qNaX7D+IIZdaj0c1khjitVpqxcmfcBzinnWp0dF9IPoDJa65e3JmsWxyucF50QW4iFCw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: p88S2m10xCoBtfpodt1jBDDw/IXwYfMFd/T5SrscqhDUPSp55QxeaeuYSqOx2MoOWkx/2q+L6CZbhmmrv7tJAQ==
-length: 1303
+edSignature: rvW/Mw3FfwKSxH5LU7w9SjUmUEQpC/e+rXbfrBhwGZZtNQdxGuJ0wLMIPT9w4nLMi8NdByW6jXQERHRO0HEjCw==
+length: 1335
 -->
