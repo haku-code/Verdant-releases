@@ -4,21 +4,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>Verdant</title>
     <item>
-      <title>Verdant 1.4.0</title>
-      <pubDate>Sat, 05 Dec 2026 02:47:20 +0000</pubDate>
-      <sparkle:version>89</sparkle:version>
-      <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
+      <title>Verdant 1.5.0</title>
+      <pubDate>Sun, 06 Dec 2026 05:48:16 +0000</pubDate>
+      <sparkle:version>91</sparkle:version>
+      <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
-<h2>Verdant 1.4.0</h2>
+<h2>Verdant 1.5.0</h2>
 <ul>
-<li>請求書を CSV にする機能、一覧からボードへのドラッグ、ボードでのカード作成を足す</li>
+<li>メールのルールを足す(設定 &gt; ルール)。条件に合うメールに色・バナーを付け、新着を指定したフォルダ(Gmail はラベル)へ振り分ける。フォルダが無ければ作る。既読・スター・通知・音・ボード・請求書の読み取りも選べる</li>
+<li>設定の画面で、ツールバーの帯に継ぎ目が出るのを直す</li>
+<li>一覧・同期・メールの読み取りまわりの不具合を直す</li>
 </ul>
       ]]></description>
-      <enclosure url="https://github.com/haku-code/Verdant-releases/releases/download/v1.4.0/Verdant-1.4.0-universal.dmg" type="application/octet-stream" length="13216778" sparkle:edSignature="FLtz2sMRi8zzw0M4p7qNaX7D+IIZdaj0c1khjitVpqxcmfcBzinnWp0dF9IPoDJa65e3JmsWxyucF50QW4iFCw=="></enclosure>
+      <enclosure url="https://github.com/haku-code/Verdant-releases/releases/download/v1.5.0/Verdant-1.5.0-universal.dmg" type="application/octet-stream" length="13537668" sparkle:edSignature="IrpLqizRwhO8ZTT4GvxQgA/fHJSxUQGfJwFZhyZsIcbw0HD79hd8OcTeYylXJ/NZ4PDD8nyrcJGHJx/M7DI1BQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: rvW/Mw3FfwKSxH5LU7w9SjUmUEQpC/e+rXbfrBhwGZZtNQdxGuJ0wLMIPT9w4nLMi8NdByW6jXQERHRO0HEjCw==
-length: 1335
+edSignature: I1CEXmoPhVRuceNkHAgclC9bgsswTKOWBKTHwlAKv8EydspmYNML9TDbKNW/N3x2I4SLXolMDQRvvMb2puEgBw==
+length: 1690
 -->
