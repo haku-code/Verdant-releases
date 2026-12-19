@@ -4,23 +4,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>Verdant</title>
     <item>
-      <title>Verdant 1.5.0</title>
-      <pubDate>Sun, 06 Dec 2026 05:48:16 +0000</pubDate>
-      <sparkle:version>91</sparkle:version>
-      <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
+      <title>Verdant 1.5.1</title>
+      <pubDate>Sat, 19 Dec 2026 07:25:23 +0000</pubDate>
+      <sparkle:version>93</sparkle:version>
+      <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
-<h2>Verdant 1.5.0</h2>
+<h2>Verdant 1.5.1</h2>
 <ul>
-<li>メールのルールを足す(設定 &gt; ルール)。条件に合うメールに色・バナーを付け、新着を指定したフォルダ(Gmail はラベル)へ振り分ける。フォルダが無ければ作る。既読・スター・通知・音・ボード・請求書の読み取りも選べる</li>
-<li>設定の画面で、ツールバーの帯に継ぎ目が出るのを直す</li>
-<li>一覧・同期・メールの読み取りまわりの不具合を直す</li>
+<li>IMAPでメールを削除したとき、サーバーが指定したゴミ箱を正しく認識するようにしました。日本語のフォルダー名にも対応を広げました。</li>
+<li>古いメールをゴミ箱に移動しても一覧に表示されないことがある問題を修正しました。</li>
+<li>自動受信とメールの移動が重なったときに、移動済みのメールが元の一覧に再表示される問題を修正しました。</li>
+<li>他のメールの誤削除を防ぐため、対象のメールだけを安全に削除できないサーバーでは操作を中止し、エラーを表示します。</li>
 </ul>
       ]]></description>
-      <enclosure url="https://github.com/haku-code/Verdant-releases/releases/download/v1.5.0/Verdant-1.5.0-universal.dmg" type="application/octet-stream" length="13537668" sparkle:edSignature="IrpLqizRwhO8ZTT4GvxQgA/fHJSxUQGfJwFZhyZsIcbw0HD79hd8OcTeYylXJ/NZ4PDD8nyrcJGHJx/M7DI1BQ=="></enclosure>
+      <enclosure url="https://github.com/haku-code/Verdant-releases/releases/download/v1.5.1/Verdant-1.5.1-universal.dmg" type="application/octet-stream" length="13534190" sparkle:edSignature="x981f4EmwjmdnBiz3qqQJdpi1J1jdAf/B8AW+vAF/PDO74ECbrjOioSQ9s4jwZ0vxZ9XMI7DMrDeIWFZu0eCDQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: I1CEXmoPhVRuceNkHAgclC9bgsswTKOWBKTHwlAKv8EydspmYNML9TDbKNW/N3x2I4SLXolMDQRvvMb2puEgBw==
-length: 1690
+edSignature: 6jxOm3kM41uBjNlzF4AS6sq4DFqgdZzd6HTA1ASRN/GIy9/SRJnMkONOhZJYVDFctGp3yZK8tnytbjr756Y+Aw==
+length: 1871
 -->
